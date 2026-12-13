@@ -21,6 +21,7 @@ ships with its own tests.
 | [RansomwareThreatLevelAssessor](./RansomwareThreatLevelAssessor) | Cybersecurity |
 | [HumanoidRobotAdoptionTracker](./HumanoidRobotAdoptionTracker) | Robotics |
 | [AIJobDisplacementRiskAssessor](./AIJobDisplacementRiskAssessor) | Labor & automation |
+| [QuantumComputingBreakthroughTracker](./QuantumComputingBreakthroughTracker) | Quantum computing |
 ## Getting started
 
 ```bash
