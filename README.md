@@ -25,6 +25,7 @@ ships with its own tests.
 | [GLP1SupplyShortageAssessor](./GLP1SupplyShortageAssessor) | Health & pharma supply |
 | [EVBatterySupplyChainAssessor](./EVBatterySupplyChainAssessor) | EV & critical minerals |
 | [GridResilienceRiskAssessor](./GridResilienceRiskAssessor) | Energy grid |
+| [DataCenterEnergyDemandAssessor](./DataCenterEnergyDemandAssessor) | AI infrastructure & energy |
 ## Getting started
 
 ```bash
