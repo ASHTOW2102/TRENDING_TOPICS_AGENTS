@@ -30,6 +30,7 @@ ships with its own tests.
 | [CBDCAdoptionTracker](./CBDCAdoptionTracker) | Finance & digital currency |
 | [AvianFluSpilloverRiskAssessor](./AvianFluSpilloverRiskAssessor) | Public health |
 | [TariffDeglobalizationImpactAssessor](./TariffDeglobalizationImpactAssessor) | Trade & geopolitics |
+| [SocialMediaAgeVerificationComplianceTracker](./SocialMediaAgeVerificationComplianceTracker) | Platform regulation |
 ## Getting started
 
 ```bash
