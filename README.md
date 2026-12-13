@@ -31,6 +31,7 @@ ships with its own tests.
 | [AvianFluSpilloverRiskAssessor](./AvianFluSpilloverRiskAssessor) | Public health |
 | [TariffDeglobalizationImpactAssessor](./TariffDeglobalizationImpactAssessor) | Trade & geopolitics |
 | [SocialMediaAgeVerificationComplianceTracker](./SocialMediaAgeVerificationComplianceTracker) | Platform regulation |
+| [CarbonCaptureScaleTracker](./CarbonCaptureScaleTracker) | Climate tech |
 ## Getting started
 
 ```bash
