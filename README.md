@@ -27,6 +27,7 @@ ships with its own tests.
 | [GridResilienceRiskAssessor](./GridResilienceRiskAssessor) | Energy grid |
 | [DataCenterEnergyDemandAssessor](./DataCenterEnergyDemandAssessor) | AI infrastructure & energy |
 | [SpaceDebrisCollisionRiskAssessor](./SpaceDebrisCollisionRiskAssessor) | Space & satellites |
+| [CBDCAdoptionTracker](./CBDCAdoptionTracker) | Finance & digital currency |
 ## Getting started
 
 ```bash
