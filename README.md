@@ -29,6 +29,7 @@ ships with its own tests.
 | [SpaceDebrisCollisionRiskAssessor](./SpaceDebrisCollisionRiskAssessor) | Space & satellites |
 | [CBDCAdoptionTracker](./CBDCAdoptionTracker) | Finance & digital currency |
 | [AvianFluSpilloverRiskAssessor](./AvianFluSpilloverRiskAssessor) | Public health |
+| [TariffDeglobalizationImpactAssessor](./TariffDeglobalizationImpactAssessor) | Trade & geopolitics |
 ## Getting started
 
 ```bash
