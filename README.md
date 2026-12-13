@@ -23,6 +23,7 @@ ships with its own tests.
 | [AIJobDisplacementRiskAssessor](./AIJobDisplacementRiskAssessor) | Labor & automation |
 | [QuantumComputingBreakthroughTracker](./QuantumComputingBreakthroughTracker) | Quantum computing |
 | [GLP1SupplyShortageAssessor](./GLP1SupplyShortageAssessor) | Health & pharma supply |
+| [EVBatterySupplyChainAssessor](./EVBatterySupplyChainAssessor) | EV & critical minerals |
 ## Getting started
 
 ```bash
