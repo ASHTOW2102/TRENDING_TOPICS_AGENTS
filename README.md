@@ -26,6 +26,7 @@ ships with its own tests.
 | [EVBatterySupplyChainAssessor](./EVBatterySupplyChainAssessor) | EV & critical minerals |
 | [GridResilienceRiskAssessor](./GridResilienceRiskAssessor) | Energy grid |
 | [DataCenterEnergyDemandAssessor](./DataCenterEnergyDemandAssessor) | AI infrastructure & energy |
+| [SpaceDebrisCollisionRiskAssessor](./SpaceDebrisCollisionRiskAssessor) | Space & satellites |
 ## Getting started
 
 ```bash
