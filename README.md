@@ -28,6 +28,7 @@ ships with its own tests.
 | [DataCenterEnergyDemandAssessor](./DataCenterEnergyDemandAssessor) | AI infrastructure & energy |
 | [SpaceDebrisCollisionRiskAssessor](./SpaceDebrisCollisionRiskAssessor) | Space & satellites |
 | [CBDCAdoptionTracker](./CBDCAdoptionTracker) | Finance & digital currency |
+| [AvianFluSpilloverRiskAssessor](./AvianFluSpilloverRiskAssessor) | Public health |
 ## Getting started
 
 ```bash
