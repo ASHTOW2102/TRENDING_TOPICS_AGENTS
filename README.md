@@ -19,6 +19,7 @@ ships with its own tests.
 | [ChipExportControlImpactAssessor](./ChipExportControlImpactAssessor) | Semiconductor geopolitics |
 | [ExtremeWeatherDisruptionAssessor](./ExtremeWeatherDisruptionAssessor) | Climate & extreme weather |
 | [RansomwareThreatLevelAssessor](./RansomwareThreatLevelAssessor) | Cybersecurity |
+| [HumanoidRobotAdoptionTracker](./HumanoidRobotAdoptionTracker) | Robotics |
 ## Getting started
 
 ```bash
