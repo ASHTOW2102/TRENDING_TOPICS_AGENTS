@@ -17,6 +17,7 @@ ships with its own tests.
 | [AIRegulationComplianceTracker](./AIRegulationComplianceTracker) | AI policy & regulation |
 | [DeepfakeElectionRiskAssessor](./DeepfakeElectionRiskAssessor) | Elections & misinformation |
 | [ChipExportControlImpactAssessor](./ChipExportControlImpactAssessor) | Semiconductor geopolitics |
+| [ExtremeWeatherDisruptionAssessor](./ExtremeWeatherDisruptionAssessor) | Climate & extreme weather |
 ## Getting started
 
 ```bash
