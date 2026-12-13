@@ -32,6 +32,7 @@ ships with its own tests.
 | [TariffDeglobalizationImpactAssessor](./TariffDeglobalizationImpactAssessor) | Trade & geopolitics |
 | [SocialMediaAgeVerificationComplianceTracker](./SocialMediaAgeVerificationComplianceTracker) | Platform regulation |
 | [CarbonCaptureScaleTracker](./CarbonCaptureScaleTracker) | Climate tech |
+| [AIContentSlopDetectionAssessor](./AIContentSlopDetectionAssessor) | Web & AI content |
 ## Getting started
 
 ```bash
