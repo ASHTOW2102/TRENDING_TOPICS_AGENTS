@@ -15,6 +15,7 @@ ships with its own tests.
 | --- | --- |
 
 | [AIRegulationComplianceTracker](./AIRegulationComplianceTracker) | AI policy & regulation |
+| [DeepfakeElectionRiskAssessor](./DeepfakeElectionRiskAssessor) | Elections & misinformation |
 ## Getting started
 
 ```bash
