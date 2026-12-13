@@ -24,6 +24,7 @@ ships with its own tests.
 | [QuantumComputingBreakthroughTracker](./QuantumComputingBreakthroughTracker) | Quantum computing |
 | [GLP1SupplyShortageAssessor](./GLP1SupplyShortageAssessor) | Health & pharma supply |
 | [EVBatterySupplyChainAssessor](./EVBatterySupplyChainAssessor) | EV & critical minerals |
+| [GridResilienceRiskAssessor](./GridResilienceRiskAssessor) | Energy grid |
 ## Getting started
 
 ```bash
