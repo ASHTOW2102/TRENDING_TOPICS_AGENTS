@@ -20,6 +20,7 @@ ships with its own tests.
 | [ExtremeWeatherDisruptionAssessor](./ExtremeWeatherDisruptionAssessor) | Climate & extreme weather |
 | [RansomwareThreatLevelAssessor](./RansomwareThreatLevelAssessor) | Cybersecurity |
 | [HumanoidRobotAdoptionTracker](./HumanoidRobotAdoptionTracker) | Robotics |
+| [AIJobDisplacementRiskAssessor](./AIJobDisplacementRiskAssessor) | Labor & automation |
 ## Getting started
 
 ```bash
