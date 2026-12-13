@@ -18,6 +18,7 @@ ships with its own tests.
 | [DeepfakeElectionRiskAssessor](./DeepfakeElectionRiskAssessor) | Elections & misinformation |
 | [ChipExportControlImpactAssessor](./ChipExportControlImpactAssessor) | Semiconductor geopolitics |
 | [ExtremeWeatherDisruptionAssessor](./ExtremeWeatherDisruptionAssessor) | Climate & extreme weather |
+| [RansomwareThreatLevelAssessor](./RansomwareThreatLevelAssessor) | Cybersecurity |
 ## Getting started
 
 ```bash
