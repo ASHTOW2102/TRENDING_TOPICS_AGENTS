@@ -14,6 +14,7 @@ ships with its own tests.
 | Agent | Topic |
 | --- | --- |
 
+| [AIRegulationComplianceTracker](./AIRegulationComplianceTracker) | AI policy & regulation |
 ## Getting started
 
 ```bash
